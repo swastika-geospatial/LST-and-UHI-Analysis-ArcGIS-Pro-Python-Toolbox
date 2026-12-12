@@ -124,25 +124,25 @@ The following maps represent the spatial outputs generated through the toolbox.
 ### 7.1 Average Land Surface Temperature (LST)
 
 <p align="center">
-  <img src="outputs/AVG_LST.jpg" width="900" alt="Average Land Surface Temperature Map">
+  <img src="outputs/AVG_LST.png" width="900" alt="Average Land Surface Temperature Map">
 </p>
 
 ### 7.2 Urban Heat Island (UHI)
 
 <p align="center">
-  <img src="outputs/UHI_KOLKATA.jpg" width="900" alt="Urban Heat Island Map">
+  <img src="outputs/UHI_KOLKATA.png" width="900" alt="Urban Heat Island Map">
 </p>
 
 ### 7.3 Surface Urban Heat Island (SUHI)
 
 <p align="center">
-  <img src="outputs/SUHI.jpg" width="900" alt="Surface Urban Heat Island Map">
+  <img src="outputs/SUHI.png" width="900" alt="Surface Urban Heat Island Map">
 </p>
 
 ### 7.4 Urban Thermal Field Variance Index (UFTVI)
 
 <p align="center">
-  <img src="outputs/UFTVI.jpg" width="900" alt="Urban Thermal Field Variance Index Map">
+  <img src="outputs/UFTVI.png" width="900" alt="Urban Thermal Field Variance Index Map">
 </p>
 
 ---
