@@ -91,7 +91,7 @@ The toolbox automates the following processing steps:
 ### Methodology Workflow
 
 <p align="center">
-  <img src="Methodology/Methodology.png" width="950" alt="LST and UHI Processing Methodology">
+  <img src="Documents/Methodology.png" width="950" alt="LST and UHI Processing Methodology">
 </p>
 
 ---
