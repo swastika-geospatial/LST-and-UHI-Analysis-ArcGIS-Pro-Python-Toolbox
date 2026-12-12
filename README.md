@@ -124,7 +124,7 @@ The following maps represent the spatial outputs generated through the toolbox.
 ### 7.1 Average Land Surface Temperature (LST)
 
 <p align="center">
-  <img src="outputs/AVG_LST.png" width="900" alt="Average Land Surface Temperature Map">
+  <img src="outputs/AVG_LST.jpg.png" width="900" alt="Average Land Surface Temperature Map">
 </p>
 
 ### 7.2 Urban Heat Island (UHI)
