@@ -23,7 +23,7 @@ It demonstrates the application of GIS automation and remote sensing techniques 
 ### Project Preview – Toolbox Interface
 
 <p align="center">
-  <img src="outputs/maps/LST_UHI_Toolbox_Interface_Side_by_Side.png" width="900" alt="ArcGIS Pro LST and UHI Toolbox Interface">
+  <img src="outputs/LST_UHI_Toolbox_Interface_Side_by_Side.png" width="900" alt="ArcGIS Pro LST and UHI Toolbox Interface">
 </p>
 
 ---
@@ -67,7 +67,7 @@ The toolbox accepts the following input parameters:
 ### Toolbox Parameter Interface
 
 <p align="center">
-  <img src="outputs/maps/Landsat8_MTL_Calibrated_North24Parganas_Toolbox.png" width="900" alt="Landsat LST and UHI Toolbox Parameters">
+  <img src="outputs/Landsat8_MTL_Calibrated_North24Parganas_Toolbox.png" width="900" alt="Landsat LST and UHI Toolbox Parameters">
 </p>
 
 ---
@@ -91,7 +91,7 @@ The toolbox automates the following processing steps:
 ### Methodology Workflow
 
 <p align="center">
-  <img src="outputs/maps/Methodology.png" width="950" alt="LST and UHI Processing Methodology">
+  <img src="Methodology/Methodology.png" width="950" alt="LST and UHI Processing Methodology">
 </p>
 
 ---
@@ -112,7 +112,7 @@ The toolbox generates 15 raster outputs across different processing categories.
 ### Generated Output Interface
 
 <p align="center">
-  <img src="outputs/maps/outputs.png" width="900" alt="Generated LST and UHI Raster Outputs">
+  <img src="outputs/outputs.png" width="900" alt="Generated LST and UHI Raster Outputs">
 </p>
 
 ---
@@ -124,25 +124,25 @@ The following maps represent the spatial outputs generated through the toolbox.
 ### 7.1 Average Land Surface Temperature (LST)
 
 <p align="center">
-  <img src="outputs/maps/AVG_LST.jpg" width="900" alt="Average Land Surface Temperature Map">
+  <img src="outputs/AVG_LST.jpg" width="900" alt="Average Land Surface Temperature Map">
 </p>
 
 ### 7.2 Urban Heat Island (UHI)
 
 <p align="center">
-  <img src="outputs/maps/UHI.jpg" width="900" alt="Urban Heat Island Map">
+  <img src="outputs/UHI_KOLKATA.jpg" width="900" alt="Urban Heat Island Map">
 </p>
 
 ### 7.3 Surface Urban Heat Island (SUHI)
 
 <p align="center">
-  <img src="outputs/maps/SUHI.jpg" width="900" alt="Surface Urban Heat Island Map">
+  <img src="outputs/SUHI.jpg" width="900" alt="Surface Urban Heat Island Map">
 </p>
 
 ### 7.4 Urban Thermal Field Variance Index (UFTVI)
 
 <p align="center">
-  <img src="outputs/maps/UFTVI.jpg" width="900" alt="Urban Thermal Field Variance Index Map">
+  <img src="outputs/UFTVI.jpg" width="900" alt="Urban Thermal Field Variance Index Map">
 </p>
 
 ---
